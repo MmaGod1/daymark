@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Quotes Generator</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  </head>
+
+  <body>
+    <header>
+      <img src="images/logo.svg" alt="Logo" />
+      <section class="button-sect">
+        <button class="theme-btn" aria-expanded="false">
+          <span id="theme-text">General</span>
+          <i class="fa-solid fa-toggle-off"></i>
+        </button>
+      </section>
+    </header>
+
+    <!-- FORM SECTION -->
+    <form id="custom-theme-section">
+      <label for="custom-theme">Enter preference:</label>
+      <input
+        type="text"
+        name="custom-theme"
+        id="custom-theme"
+        placeholder="e.g law, economics"
+      />
+      <button type="submit" id="btn">Add</button>
+    </form>
+
+    <!-- IMAGE AND QUOTE SECTION -->
+    <main class="container">
+      <div class="pic-card">
+        <img src="" alt="Quote Picture" id="quote-img" />
+
+        <!-- HOVER ACTION BUTTONS -->
+        <div class="card-actions">
+          <button
+            type="button"
+            id="download-btn"
+            title="Download Card"
+            aria-label="Download Card"
+          >
+            <i class="fa-solid fa-download"></i>
+          </button>
+          <button
+            type="button"
+            id="share-btn"
+            title="Share to different apps"
+            aria-label="Share to different apps"
+          >
+            <i class="fa-solid fa-share-nodes"></i>
+          </button>
+        </div>
+
+        <section class="quote-overlay">
+          <p class="date"></p>
+          <p class="quote"></p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
